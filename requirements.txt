@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+xgboost
+prophet
+Linear
+Decision Tree
+Random Forest
+Mysql
+Time Series Forecasting
